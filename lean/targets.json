@@ -24,6 +24,30 @@
           "value": "精确值判定了这个系综族在问题覆盖的各个局部维数中，能否用自适应局部测量达到正部分转置测量的最优成功概率。"
         }
       },
+      "review": {
+        "boundary_cases": "The first included dimension is three. Diagonal states and both off-diagonal labels occur in every admitted dimension. Below dimension three the target makes no assertion. Equality at the upper endpoint resolves the three alternatives because the endpoints are distinct throughout the stated range.",
+        "correspondence": {
+          "conclusion": "For each permitted dimension the supremum equals one half. This is the upper endpoint in Equation Sixty-One and is strictly greater than its lower endpoint in each permitted dimension.",
+          "correspondence": "The dimension and basis are represented by finite coordinate types and complex amplitudes. Coarse graining the leaves by the guessed label identifies the tree score with the pure-state measurement probability. The supremum of the continuous success functional agrees for finite round and full LOCC by the cited closure inclusions.",
+          "definitions": "The normalized Fourier rows define the diagonal states. Each unordered coordinate pair contributes a symmetric and an antisymmetric unit vector with opposite ordered labels. The ensemble has a uniform prior over those ordered labels.",
+          "hypotheses": "Both local spaces have the same finite complex dimension, an integer at least three. The example fixes balanced off-diagonal amplitudes and the normalized Fourier matrix. A candidate protocol acts locally at each node, with complete instruments and classical conditioning on past outcomes.",
+          "reviewer": "site-review-MH8EQ6n-itbWU4VlcOOMBPpURAoVwVqEJ5NrkkpHorY",
+          "scope": "This formalizes the exact-value question of Example Seventeen for this Fourier ensemble. It records the upper-endpoint answer supported by the later research dossier and the original PPT bound. The paper's first tightness question has a separate topic, as do the questions about arbitrary LDOI bases.",
+          "source_statement": "Johnston and Russo, arXiv version one, Example Seventeen, page nineteen, ask in the last paragraph of the example whether the LOCC supremum equals either endpoint from Equation Sixty-One or takes an intermediate value."
+        },
+        "dependencies": "Definition Six and Equation Twenty-One identify the basis. Example Seventeen fixes the matrix and the amplitudes and gives Equation Sixty-One. The state-discrimination preliminaries define the weighted objective. The cited LOCC topology and square-instrument correspondence explain the carrier. The dossier and the PPT bound justify the asserted endpoint on paper.",
+        "domains": "The dimension is a natural number, the input is a complex vector on a product of two finite coordinate sets, and each ordered pair is both an input label and a guess. Each node has a finite family of square Kraus operators on one local factor. Scores and the supremum are real.",
+        "evidence": {
+          "audit_sha256": "4d825f3bd5ad3e2eb35d393caf31887378bc83a8b3b035d8df5725498f85a9bb",
+          "owner_pull_request": 1,
+          "proposal_sha256": "4af082d1f13fb1d97ed0f67ede9dd45f67a8326f47df5e37d939608e91c425b1"
+        },
+        "nonvacuity": "Every admitted coordinate set has a label and hence supports a constant guess leaf. Node completeness preserves total branch mass, so the success range is nonempty and bounded above by one on a normalized ensemble.",
+        "preparer": "site-publication-92cf718a8c90d53956025ea6ecdddf8bb239cebd",
+        "reviewer": "site-review-MH8EQ6n-itbWU4VlcOOMBPpURAoVwVqEJ5NrkkpHorY",
+        "source_sha256": "08c4750568888d3b647c4d3e01133319242b595f697fa9641d6f65f9da414f7d",
+        "target_digest": "60241c485ca3b504fd89c42edb8e83a4699f91f60f06e117689a114ab573c62b"
+      },
       "source": {
         "authors": [
           "Nathaniel Johnston",
@@ -35,7 +59,7 @@
         "revision": "92cf718a8c90d53956025ea6ecdddf8bb239cebd",
         "sha256": "08c4750568888d3b647c4d3e01133319242b595f697fa9641d6f65f9da414f7d"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "60241c485ca3b504fd89c42edb8e83a4699f91f60f06e117689a114ab573c62b"
     }
   }

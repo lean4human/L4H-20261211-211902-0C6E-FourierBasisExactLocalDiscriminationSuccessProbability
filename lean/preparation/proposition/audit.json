@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "In the smallest admitted dimension, three, the two finite index sets each have three elements and the normalizing denominator is nonzero.",
+      "clause": "dimension-and-fourier",
+      "conclusion": "The named entry is precisely the coefficient used in each row expansion of the corresponding diagonal state.",
+      "definitions": "The diagonal amplitudes use the normalized discrete Fourier matrix. The complex exponential has positive phase and its denominator is the positive square root of the dimension.",
+      "dependencies": "The outer dimension guard is in the public proposition. Example Seventeen supplies the Fourier specialization of the basis in Definition Six.",
+      "hypotheses": "Two local complex spaces share a single dimension parameter. The basis coordinates use zero-based indexing throughout the frozen manuscript and Lean.",
+      "nonvacuity": "A positive admitted dimension provides each matrix index and a well-defined normalized Fourier matrix.",
+      "quantifiers": "Every local dimension is an integer at least three, and matrix entries range over two independent coordinates of that dimension.",
+      "scope_and_credit": "Johnston and Russo specify the ensemble. The explicit entry convention spells out their Fourier choice using zero-based coordinates.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The equality branch handles every diagonal label. Strict comparison and its complementary distinct-label branch exhaust the remaining orderings.",
+      "clause": "basis-vectors",
+      "conclusion": "The three branches represent respectively the diagonal, symmetric and antisymmetric vectors, with the off-diagonal states divided by the square root of two.",
+      "definitions": "The diagonal vector is supported on equal coordinates. For increasing labels the coordinate amplitudes add, and for reversed labels they subtract in the manuscript order.",
+      "dependencies": "The Fourier entry supplies the diagonal coefficient. Coordinate indicator functions realize the computational tensor basis in the two other branches.",
+      "hypotheses": "The coefficient pair in Example Seventeen is balanced and real, and all component indices are in the common finite coordinate set.",
+      "nonvacuity": "At dimension three the diagonal labels and both signs occur. Each listed vector has unit norm by the normalization of the row or of the two coefficients.",
+      "quantifiers": "Every ordered pair of coordinates labels a vector. A diagonal label uses a full Fourier row, and each strictly ordered coordinate pair gives two states.",
+      "scope_and_credit": "Definition Six and Equation Twenty-One specify the general family, and Example Seventeen fixes the Fourier and balanced choices.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A leaf can terminate the protocol immediately. Zero-weight outcomes can be assigned a label and contribute zero to the success probability.",
+      "clause": "complete-local-protocols",
+      "conclusion": "Complete instruments define local measurements and the summed correct-leaf mass is the probability of a correct guess for the input label.",
+      "definitions": "Each node acts on Alice's or Bob's coordinate only. A leaf declares an ordered label and its branch mass is the squared norm of the final vector.",
+      "dependencies": "Refining outcomes by Kraus index and compressing each branch image to the input dimension preserves the induced outcome probabilities. Grouping leaves with the same guess yields one effect per label.",
+      "hypotheses": "The sum of the conjugate transpose times the Kraus operator is the identity at each node. Outcome history is represented by the selected subtree.",
+      "nonvacuity": "A constant guess leaf is available in every admitted dimension. Node completeness preserves the total mass passed to the children.",
+      "quantifiers": "For every admitted dimension the score ranges over finite protocol trees. Each internal node has a finite set of outcomes that select child trees.",
+      "scope_and_credit": "The protocol encodes the full LOCC optimization through the finite round supremum. Chitambar and coauthors give the closure inclusions cited for this correspondence.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The normalization is positive on every admitted dimension. Impossible branches contribute zero, and a terminal guess is scored by equality of ordered labels.",
+      "clause": "uniform-success",
+      "conclusion": "For each induced measurement the uniform average of the correct-leaf scores equals the pure-state expectation of the effect with the matching label.",
+      "definitions": "The score adds squared norms only at leaves whose guesses equal the input label. The uniform average gives each label the reciprocal of the square of the dimension.",
+      "dependencies": "The paper's success definition on pages three and four pairs each effect with its input density operator. For a pure state that pairing is the effect's vector expectation.",
+      "hypotheses": "The input vectors are the normalized states of the fixed ensemble. The tree is complete at each internal node and always produces a label at its leaves.",
+      "nonvacuity": "At dimension three there are nine equally weighted states. A constant guess protocol succeeds on the single state with its chosen label.",
+      "quantifiers": "The uniform success sum uses every ordered label exactly once, including all diagonal labels and each of the signs for every unordered pair.",
+      "scope_and_credit": "The score implements minimum-error ordered-label discrimination for this fixed prior and the exact ensemble in Example Seventeen.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The equivalence uses the supremum even when a measurement class is nonclosed. A finite attaining protocol, when supplied, also attains the full supremum.",
+      "clause": "locc-supremum",
+      "conclusion": "Continuity and the inclusions identify the finite-protocol supremum with the full LOCC supremum in the original question.",
+      "definitions": "The set range consists of the real uniform success scores. Supremum in the manuscript is over the measurement effects induced by the relevant LOCC protocols.",
+      "dependencies": "The success definition provides the score map. Section Two dot Two of Chitambar and coauthors provides the topology supporting the equal suprema.",
+      "hypotheses": "With fixed finite input and reported labels, the success probability is continuous in the effects. Finite round LOCC lies within LOCC, which lies within the closure of finite round LOCC.",
+      "nonvacuity": "The range contains the score of a constant guess and is bounded above by one since each term is a probability with a normalized prior.",
+      "quantifiers": "The supremum ranges over all finite protocol trees at the given dimension, allowing arbitrary finite depth and finite outcome counts.",
+      "scope_and_credit": "This equality of suprema is the modeling correspondence for the question of Johnston and Russo and is justified at the mathematical reading level.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "In dimension three the lower endpoint is four ninths and differs from one half. The lower endpoint is strictly smaller in every dimension in the quantified domain.",
+      "clause": "exact-value",
+      "conclusion": "The target gives the exact answer in every admitted dimension. The upper endpoint occurs in all of them and the lower endpoint and interior occur in none because the bounds are distinct.",
+      "definitions": "The target's real constant one half is the upper endpoint of the interval in Equation Sixty-One. Its variable quantity is the supremum of the preceding score range.",
+      "dependencies": "Example Seventeen's PPT upper bound also bounds LOCC by inclusion. Items one and two of the fixed dossier give the corresponding attaining protocol on paper.",
+      "hypotheses": "The Fourier basis and uniform prior are fixed through the preceding definitions. There are no extra assumptions on the allowed dimensions or protocols.",
+      "nonvacuity": "The domain includes dimension three and arbitrarily large integers. Every admitted dimension has a nonempty bounded protocol score range.",
+      "quantifiers": "The implication is universally quantified over natural dimensions. The guard corresponds to the manuscript's request for the exact value in each dimension starting at three.",
+      "scope_and_credit": "Johnston and Russo ask the endpoint or intermediate-value question in the last paragraph of Example Seventeen. The published question and the dossier's later answer keep their respective attribution.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "4af082d1f13fb1d97ed0f67ede9dd45f67a8326f47df5e37d939608e91c425b1",
+  "repository": "lean4human/L4H-20261211-211902-0C6E-FourierBasisExactLocalDiscriminationSuccessProbability",
+  "reviewer_operation": "site-review-MH8EQ6n-itbWU4VlcOOMBPpURAoVwVqEJ5NrkkpHorY",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The frozen statement is the endpoint-or-interior question in the last paragraph of Example Seventeen, made explicit for each dimension in its domain. The anchors account for the common dimension, Fourier entries, all three state branches, the local instruments and guesses, the uniform objective and measurement supremum, and the proposed exact value. The value one half settles all endpoint alternatives because the displayed interval has distinct endpoints throughout that domain. The second sentence of that paragraph asks for the value beyond the separate question whether the lower bound is always tight. The source fixes the ensemble and provides the upper bound, and the fixed dossier provides the paper argument for attainment.",
+  "source_digest": "08c4750568888d3b647c4d3e01133319242b595f697fa9641d6f65f9da414f7d",
+  "target_id": "proposition"
+}
