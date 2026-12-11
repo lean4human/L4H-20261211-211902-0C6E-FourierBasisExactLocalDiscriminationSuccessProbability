@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-211902-0C6E-FourierBasisExactLocalDiscriminationSuccessProbability",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $n\\ge 3$ be an integer and write $\\lvert i,j\\rangle=\\lvert i\\rangle\\otimes\\lvert j\\rangle$ for the computational basis of $\\mathbb{C}^n\\otimes\\mathbb{C}^n$, indexed from zero. Let $U$ be the normalized Fourier matrix with entries $U_{ik}=n^{-1/2}\\exp(2\\pi\\mathrm{i}\\,ik/n)$. The following vectors form an orthonormal locally diagonal orthogonally invariant (LDOI) basis.\n\n$$\\begin{aligned}\\lvert\\phi_{ii}\\rangle&=\\sum_{k=0}^{n-1}U_{ik}\\lvert k,k\\rangle &&(0\\le i<n),\\\\ \\lvert\\phi_{ij}\\rangle&=\\frac{\\lvert i,j\\rangle+\\lvert j,i\\rangle}{\\sqrt{2}} &&(0\\le i<j<n),\\\\ \\lvert\\phi_{ji}\\rangle&=\\frac{\\lvert i,j\\rangle-\\lvert j,i\\rangle}{\\sqrt{2}} &&(0\\le i<j<n).\\end{aligned}$$\n\nFor each ordered pair $(i,j)$, the ensemble contains the state $\\lvert\\phi_{ij}\\rangle\\langle\\phi_{ij}\\rvert$ with prior $1/n^2$. For minimum-error discrimination by local operations and classical communication (LOCC), each POVM outcome $(i,j)$ guesses that ordered label. The supremum of the average success probability is\n\n$$s_n=\\sup_{\\{M_{ij}\\}\\in\\mathrm{LOCC}}\\frac{1}{n^2}\\sum_{i,j=0}^{n-1}\\langle\\phi_{ij}\\rvert M_{ij}\\lvert\\phi_{ij}\\rangle.$$\n\nExample Seventeen gives the bounds\n\n$$\\frac12-\\frac{n-2}{2n^2}\\le s_n\\le\\frac12.$$\n\nDetermine the exact value of $s_n$ for every integer $n\\ge 3$. In which dimensions does it equal the lower endpoint, equal the upper endpoint, or lie strictly between the endpoints?",
+          "title": "What is the exact LOCC success probability for the Fourier LDOI ensemble?",
+          "value": "The exact value determines whether adaptive local measurements can attain the positive-partial-transpose optimum for this family in every local dimension covered by the question."
+        },
+        "zh": {
+          "statement": "设 $n\\ge 3$ 为整数，记 $\\lvert i,j\\rangle=\\lvert i\\rangle\\otimes\\lvert j\\rangle$ 为 $\\mathbb{C}^n\\otimes\\mathbb{C}^n$ 的计算基，指标从零开始。令 $U$ 为归一化傅里叶矩阵，矩阵元为 $U_{ik}=n^{-1/2}\\exp(2\\pi\\mathrm{i}\\,ik/n)$。下列向量构成局部对角正交不变（LDOI）的正交归一基。\n\n$$\\begin{aligned}\\lvert\\phi_{ii}\\rangle&=\\sum_{k=0}^{n-1}U_{ik}\\lvert k,k\\rangle &&(0\\le i<n),\\\\ \\lvert\\phi_{ij}\\rangle&=\\frac{\\lvert i,j\\rangle+\\lvert j,i\\rangle}{\\sqrt{2}} &&(0\\le i<j<n),\\\\ \\lvert\\phi_{ji}\\rangle&=\\frac{\\lvert i,j\\rangle-\\lvert j,i\\rangle}{\\sqrt{2}} &&(0\\le i<j<n).\\end{aligned}$$\n\n对每个有序对 $(i,j)$，系综包含纯态 $\\lvert\\phi_{ij}\\rangle\\langle\\phi_{ij}\\rvert$，其先验概率为 $1/n^2$。在局部操作与经典通信（LOCC）的最小错误判别中，正算子值测度的结果 $(i,j)$ 表示猜测该有序标签。平均成功概率的上确界为\n\n$$s_n=\\sup_{\\{M_{ij}\\}\\in\\mathrm{LOCC}}\\frac{1}{n^2}\\sum_{i,j=0}^{n-1}\\langle\\phi_{ij}\\rvert M_{ij}\\lvert\\phi_{ij}\\rangle.$$\n\n例十七给出上下界\n\n$$\\frac12-\\frac{n-2}{2n^2}\\le s_n\\le\\frac12.$$\n\n求每个整数 $n\\ge 3$ 对应的 $s_n$ 的精确值。在哪些维数下它等于下界、等于上界或严格介于两者之间？",
+          "title": "傅里叶局部对角正交不变系综的 LOCC 判别最优成功概率是多少？",
+          "value": "精确值判定了这个系综族在问题覆盖的各个局部维数中，能否用自适应局部测量达到正部分转置测量的最优成功概率。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Nathaniel Johnston",
+          "Vincent Russo"
+        ],
+        "locator": "Example Seventeen, the final paragraph on page nineteen and Equation Sixty-One on page eighteen. The basis is specified by Definition Six and Equation Twenty-One on page nine. The success objective and the LOCC supremum are defined on pages three and four.",
+        "path": "README.md",
+        "prior_credit": "Nathaniel Johnston and Vincent Russo pose the exact-value question and prove the PPT and separable upper endpoint. The TrureTuring research dossier gives the paper proof that a finite-round LOCC protocol attains one half in every local dimension covered by the question.",
+        "revision": "92cf718a8c90d53956025ea6ecdddf8bb239cebd",
+        "sha256": "08c4750568888d3b647c4d3e01133319242b595f697fa9641d6f65f9da414f7d"
+      },
+      "state": "preparing",
+      "target_digest": "60241c485ca3b504fd89c42edb8e83a4699f91f60f06e117689a114ab573c62b"
+    }
+  }
 }
